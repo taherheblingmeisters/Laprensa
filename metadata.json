@@ -1,0 +1,7 @@
+{
+  "name": "Remix: La Prensa Burger",
+  "description": "Las mejores smash burgers de Madrid. Modernas, industriales y apasionadas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
